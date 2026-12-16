@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a4083e33cac06e4c9da1b0470d8c981, type: 3}
+  m_Name: HexWorldConfig
+  m_EditorClassIdentifier: HexaWarrior::HexaWarrior.World.HexWorldConfig
+  seed: 1234
+  hexRadius: 1
+  chunkSize: 6
+  terrain:
+    mountainSpacing: 120
+    mountainChance: 0.8
+    mountainRadius: 18
+    mountainHeight: 24
+    secondPeakChance: 0.4
+    hillSpacing: 24
+    hillChance: 0.7
+    hillHeight: 3
+    lakeScale: 0.018
+    lakeThreshold: 0.34
+    riverScale: 0.007
+    riverWidth: 0.022
+    moistureScale: 0.035
+    dirtBelow: 0.38
+    forestAbove: 0.54
+    beachWidth: 0.025
+  tileTypes:
+  - {fileID: 11400000, guid: 47c7423fc6ef7d04799ceafe5fe845d8, type: 2}
+  - {fileID: 11400000, guid: cce4a1118a1aa58468f1324208f70fc6, type: 2}
+  - {fileID: 11400000, guid: 02a7dfdebdecff84f98c1ed4ab1c9675, type: 2}
+  - {fileID: 11400000, guid: 5df897be2b1bf234c8f45393da3e5113, type: 2}
+  - {fileID: 11400000, guid: 63cd4727ed527624ca234b3042999f31, type: 2}
+  - {fileID: 11400000, guid: 8652d5f4597d66747aca3dcc1bcf638a, type: 2}
+  - {fileID: 11400000, guid: 14585bc9bae24c4419ec1ba744c1731b, type: 2}

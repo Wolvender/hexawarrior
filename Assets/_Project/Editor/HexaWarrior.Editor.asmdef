@@ -1,0 +1,6 @@
+{
+    "name": "HexaWarrior.Editor",
+    "rootNamespace": "HexaWarrior.EditorTools",
+    "references": ["HexaWarrior", "UnityEngine.UI"],
+    "includePlatforms": ["Editor"]
+}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 815ea0cfd4e3e2e4a8114e2a1c4cbd94, type: 3}
+  m_Name: TileType_Dirt
+  m_EditorClassIdentifier: HexaWarrior::HexaWarrior.World.HexTileType
+  biome: 2
+  variants:
+  - {fileID: 7026461534599623811, guid: 012742e98fa754c4c8218efd5c905077, type: 3}
+  - {fileID: 7026461534599623811, guid: 012742e98fa754c4c8218efd5c905077, type: 3}
+  - {fileID: 7026461534599623811, guid: 012742e98fa754c4c8218efd5c905077, type: 3}
+  - {fileID: 7026461534599623811, guid: 012742e98fa754c4c8218efd5c905077, type: 3}
+  - {fileID: 7026461534599623811, guid: 012742e98fa754c4c8218efd5c905077, type: 3}
+  - {fileID: 7026461534599623811, guid: 012742e98fa754c4c8218efd5c905077, type: 3}
+  - {fileID: 7026461534599623811, guid: 012742e98fa754c4c8218efd5c905077, type: 3}
+  - {fileID: 7026461534599623811, guid: 012742e98fa754c4c8218efd5c905077, type: 3}
+  - {fileID: 3059305755289205494, guid: a2468d882e315724585370bc64c3f14f, type: 3}
+  randomRotation: 1

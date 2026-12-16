@@ -1,0 +1,6 @@
+{
+    "name": "HexaWarrior",
+    "rootNamespace": "HexaWarrior",
+    "references": ["Unity.InputSystem", "UnityEngine.UI"],
+    "autoReferenced": true
+}

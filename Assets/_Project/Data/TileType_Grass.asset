@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 815ea0cfd4e3e2e4a8114e2a1c4cbd94, type: 3}
+  m_Name: TileType_Grass
+  m_EditorClassIdentifier: HexaWarrior::HexaWarrior.World.HexTileType
+  biome: 0
+  variants:
+  - {fileID: 4862744178486058583, guid: 8d0a8088b0120a14488878166b9845e7, type: 3}
+  - {fileID: 4862744178486058583, guid: 8d0a8088b0120a14488878166b9845e7, type: 3}
+  - {fileID: 4862744178486058583, guid: 8d0a8088b0120a14488878166b9845e7, type: 3}
+  - {fileID: 4862744178486058583, guid: 8d0a8088b0120a14488878166b9845e7, type: 3}
+  - {fileID: 4862744178486058583, guid: 8d0a8088b0120a14488878166b9845e7, type: 3}
+  - {fileID: 4862744178486058583, guid: 8d0a8088b0120a14488878166b9845e7, type: 3}
+  - {fileID: 4862744178486058583, guid: 8d0a8088b0120a14488878166b9845e7, type: 3}
+  - {fileID: 3418996388631211744, guid: 730bd87b41e840540ba48e35402c293f, type: 3}
+  randomRotation: 1
